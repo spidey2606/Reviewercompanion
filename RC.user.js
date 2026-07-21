@@ -6,6 +6,14 @@
 // @author       Piyush
 // @match        http://*/*
 // @match        https://*/*
+// @match        https://de-pre-prod.amazon.com/*
+// @match        https://it-pre-prod.amazon.com/*
+// @match        https://fr-pre-prod.amazon.com/*
+// @match        https://es-pre-prod.amazon.com/*
+// @match        https://ca-pre-prod.amazon.com/*
+// @match        https://mx-pre-prod.amazon.com/*
+// @match        https://uk-pre-prod.amazon.com/*
+// @match        https://in-pre-prod.amazon.com/*
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_addStyle
