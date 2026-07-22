@@ -281,7 +281,7 @@
   // ---------------------------------------------------------------------
   function buildComment(reviewType, sourceType, url) {
     const label = `${reviewType} + ${sourceType}`;
-    const linkLine = `${sourceType} Link-\n${url}`;
+    const linkLine = `${sourceType} Link- ${url}`;
     if (reviewType === 'Accurate') {
       return `${label}\n\n${linkLine}`;
     }
